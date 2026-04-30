@@ -1,0 +1,14 @@
+D:\Homework\Life\Vitalik\FINAL VERSIONS\AIRPORT SIMULATOR\AirportSimulator\bin\Debug\net9.0\AirportSimulator.exe
+D:\Homework\Life\Vitalik\FINAL VERSIONS\AIRPORT SIMULATOR\AirportSimulator\bin\Debug\net9.0\AirportSimulator.deps.json
+D:\Homework\Life\Vitalik\FINAL VERSIONS\AIRPORT SIMULATOR\AirportSimulator\bin\Debug\net9.0\AirportSimulator.runtimeconfig.json
+D:\Homework\Life\Vitalik\FINAL VERSIONS\AIRPORT SIMULATOR\AirportSimulator\bin\Debug\net9.0\AirportSimulator.dll
+D:\Homework\Life\Vitalik\FINAL VERSIONS\AIRPORT SIMULATOR\AirportSimulator\bin\Debug\net9.0\AirportSimulator.pdb
+D:\Homework\Life\Vitalik\FINAL VERSIONS\AIRPORT SIMULATOR\AirportSimulator\obj\Debug\net9.0\AirportSimulator.GeneratedMSBuildEditorConfig.editorconfig
+D:\Homework\Life\Vitalik\FINAL VERSIONS\AIRPORT SIMULATOR\AirportSimulator\obj\Debug\net9.0\AirportSimulator.AssemblyInfoInputs.cache
+D:\Homework\Life\Vitalik\FINAL VERSIONS\AIRPORT SIMULATOR\AirportSimulator\obj\Debug\net9.0\AirportSimulator.AssemblyInfo.cs
+D:\Homework\Life\Vitalik\FINAL VERSIONS\AIRPORT SIMULATOR\AirportSimulator\obj\Debug\net9.0\AirportSimulator.csproj.CoreCompileInputs.cache
+D:\Homework\Life\Vitalik\FINAL VERSIONS\AIRPORT SIMULATOR\AirportSimulator\obj\Debug\net9.0\AirportSimulator.dll
+D:\Homework\Life\Vitalik\FINAL VERSIONS\AIRPORT SIMULATOR\AirportSimulator\obj\Debug\net9.0\refint\AirportSimulator.dll
+D:\Homework\Life\Vitalik\FINAL VERSIONS\AIRPORT SIMULATOR\AirportSimulator\obj\Debug\net9.0\AirportSimulator.pdb
+D:\Homework\Life\Vitalik\FINAL VERSIONS\AIRPORT SIMULATOR\AirportSimulator\obj\Debug\net9.0\AirportSimulator.genruntimeconfig.cache
+D:\Homework\Life\Vitalik\FINAL VERSIONS\AIRPORT SIMULATOR\AirportSimulator\obj\Debug\net9.0\ref\AirportSimulator.dll
